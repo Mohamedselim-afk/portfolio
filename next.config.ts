@@ -1,9 +1,24 @@
 import type { NextConfig } from "next";
 
+const isGithubActions = process.env.GITHUB_ACTIONS === "true";
+
 const nextConfig: NextConfig = {
   /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  ...(isGithubActions
+    ? {
+        output: "export",
+        basePath: "/portfolio",
+        images: {
+          unoptimized: true,
+        },
+      }
+    : {
+        cacheComponents: true,
+        partialPrefetching: true,
+      }),
+  experimental: {
+    agentUpgrade: "security",
+  },
   turbopack: {
     rules: {
       "*.css": {
