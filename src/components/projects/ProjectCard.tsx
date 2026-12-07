@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import { Project } from '@/types/project';
 import { ProjectCover } from '@/components/ui';
+import { withBasePath } from '@/lib/utils';
 
 interface ProjectCardProps {
   project: Project;
@@ -16,7 +17,7 @@ export function ProjectCard({ project, featured = false }: ProjectCardProps) {
       <div className="relative aspect-16/10 w-full overflow-hidden bg-stone-900 border-b border-stone-200/60 dark:border-white/5">
         {project.coverImage ? (
           <Image
-            src={project.coverImage}
+            src={withBasePath(project.coverImage)}
             alt={project.title}
             fill
             sizes="(max-width: 768px) 100vw, 50vw"

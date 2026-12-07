@@ -4,6 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { AtSign, GalleryHorizontalEnd } from 'lucide-react';
 import { siteConfig } from '@/data/siteConfig';
+import { withBasePath } from '@/lib/utils';
 
 export function Hero() {
   return (
@@ -20,7 +21,7 @@ export function Hero() {
                 height={160}
                 priority
                 className="relative w-28 h-28 sm:w-32 sm:h-32 md:w-36 md:h-36 object-contain drop-shadow-2xl transition-transform duration-300 group-hover:scale-105"
-                src="/avatar.png"
+                src={withBasePath('/avatar.png')}
               />
             </div>
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight">

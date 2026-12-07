@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { projects, getProjectBySlug, getAdjacentProjects } from '@/data/projects';
 import { Container, Badge, Button, ProjectCover } from '@/components/ui';
+import { withBasePath } from '@/lib/utils';
 
 import { Suspense } from 'react';
 
@@ -130,7 +131,7 @@ async function ProjectCaseStudyContent({ params }: PageProps) {
         <div className="relative aspect-16/10 sm:aspect-21/9 w-full rounded-2xl sm:rounded-3xl overflow-hidden border border-stone-200 dark:border-stone-800 bg-stone-900 mb-12 sm:mb-16 shadow-xl">
           {project.coverImage ? (
             <Image
-              src={project.coverImage}
+              src={withBasePath(project.coverImage)}
               alt={project.title}
               fill
               priority
