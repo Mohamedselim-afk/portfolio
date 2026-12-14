@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { AtSign, GalleryHorizontalEnd } from 'lucide-react';
+import { AtSign, Download, GalleryHorizontalEnd } from 'lucide-react';
 import { siteConfig } from '@/data/siteConfig';
 import { withBasePath } from '@/lib/utils';
 
@@ -41,7 +41,7 @@ export function Hero() {
           </p>
 
           {/* Action dock */}
-          <div className="flex flex-col gap-6 lg:gap-0 lg:flex-row lg:items-center justify-between max-w-[600px] mt-8">
+          <div className="flex flex-col gap-6 lg:gap-0 lg:flex-row lg:items-center justify-between max-w-[750px] mt-8">
             <div className="flex flex-wrap sm:flex-nowrap gap-2.5 sm:gap-4">
               <a
                 className="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium border border-stone-200 dark:border-white/10 bg-background hover:bg-stone-100 dark:hover:bg-white/10 h-10 px-4 py-2 shadow-xl transition-colors flex-1 sm:flex-initial"
@@ -57,6 +57,16 @@ export function Hero() {
                 <GalleryHorizontalEnd className="mr-2 h-5 w-5" />
                 View Projects
               </Link>
+              <a
+                className="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium border border-stone-200 dark:border-white/10 bg-background hover:bg-stone-100 dark:hover:bg-white/10 h-10 px-4 py-2 shadow-xl transition-colors flex-1 sm:flex-initial"
+                href={withBasePath('/Mohamed_Selim_CV.pdf')}
+                download="Mohamed_Selim_CV.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Download className="mr-2 h-5 w-5" />
+                Download CV
+              </a>
             </div>
 
             <div className="shrink-0 w-[1px] bg-stone-300 dark:bg-white/20 h-4 hidden lg:block" />
