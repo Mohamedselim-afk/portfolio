@@ -17,7 +17,7 @@ export const siteConfig: SiteConfig = {
   name: 'Mohamed Selim',
   title: 'Software Engineer',
   description: 'Software Engineer specializing in Flutter development, backend integration, and modern web applications.',
-  url: 'https://mohamedselim.dev', // placeholder
+  url: 'https://portfolio-eight-mu-85.vercel.app',
   email: 'mohamedselemdev@gmail.com',
   phone: '+20 102 731 6003',
   location: 'Cairo, Egypt',
